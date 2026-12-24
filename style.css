@@ -325,3 +325,51 @@ input[type="checkbox"]:checked {
   background-color: #D4A24C; /* Selected background */
   border-color: #D4A24C;     /* Selected border */
 }
+
+
+
+
+/* RESPONSIVE */
+
+/* tablets and small windows: stack the main columns */
+@media (max-width: 1100px) {
+    main { margin-inline: 3%; }
+    .character-creation form { margin: 15px; }
+    form > .d-flex { flex-direction: column; }
+    form > .d-flex > * { flex: none; }
+}
+
+/* phones */
+@media (max-width: 600px) {
+    main { margin-inline: 0; margin-bottom: 80px; }
+    header { flex-wrap: wrap; padding: 8px; text-align: center; }
+    h1 { font-size: 24px; }
+    .container { border-radius: 8px; }
+    .character-creation { font-size: 16px; overflow-wrap: anywhere; }
+    .character-creation form { margin: 4px; }
+    .col { margin: 3px; }
+
+    .g-template-50-50 {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: none;
+    }
+    .d-grid textarea { min-height: 160px; }
+
+    /* spell slots wrap onto new lines */
+    div.col.d-flex:not(.d-flex-column) { flex-wrap: wrap; }
+
+    input, textarea { max-width: 100%; }
+
+    /* dice roller fits the screen */
+    #menuBox {
+        box-sizing: border-box;
+        width: calc(100vw - 20px);
+        height: auto;
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+    #menuBox .d-flex { flex-wrap: wrap; }
+    #dieResults { width: 100%; }
+    .dieButton { margin: 3px; }
+    .dieImg { width: 56px; }
+}
