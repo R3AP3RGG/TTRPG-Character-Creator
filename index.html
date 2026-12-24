@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/Icons/paper.png">
+    <script src="script.js" defer></script>
+    
+    <title data-i18n="title">Character Creation</title>
+</head>
+<body>
+    <header class="d-flex justify-around align-center">
+        <h1 data-i18n="title">Character Creation</h1>
+        <button class="cool-btn" type="button" id="lang-toggle">EL / EN / RU</button>
+    </header>
+    <main>
+        <div class="character-creation container">
+            <form>
+                <div class="d-flex flex-25-25-25-25">
+                    <div class="col flex-1 d-flex d-flex-column">
+                        <label for="name"><span data-i18n="charName">Character Name</span></label><input id="name" class="wid150px" name="name" type="text">
+                    </div>
+                    <div class="col flex-1 d-flex d-flex-column">
+                        <label for="race"><span data-i18n="race">Race</span></label><input id="race" class="wid150px" name="race" type="text">
+                    </div>
+                    <div class="col flex-1 d-flex d-flex-column">
+                        <label for="class"><span data-i18n="class">Class</span></label><input id="class" class="wid150px" name="class" type="text">
+                    </div>
+                    <div class="col flex-1 d-flex d-flex-column">
+                        <label for="level"><span data-i18n="level">Level</span></label><input id="level" class="wid50px" name="level" type="number" value="1">
+                    </div>
+                </div>
+                <div class="d-flex justify-between">
+                    <div class="flex-1">
+                        <div class="col d-flex justify-between">
+                            <label for="ProfBonus"><span data-i18n="profBonus">Proficiency Bonus</span></label>
+                            <input class="wid50px" type="number" value="0">
+                        </div>
+                        <div class="d-flex d-flex-column">
+                            <div class="col d-flex d-flex-column justify-center align-center">
+                                <h3 class="col text-center" data-i18n="saves">Saving Throws</h3>
+                                
+                                <label for="str-save"><span data-i18n="str">Strength</span></label>
+                                <div class="d-flex justify-center align-center" >
+                                    <input class="m10" type="checkbox">
+                                    <input id="str-save" class="wid50px" name="str-save" type="number" value="0">
+                                </div>                                
+                                
+                                <label for="dex-save"><span data-i18n="dex">Dexterity</span></label>
+                                <div class="d-flex justify-center align-center">
+                                    <input class="m10" type="checkbox">
+                                    <input id="dex-save" class="wid50px" name="dex-save" type="number" value="0">
+                                </div>                                
+                                
+                                <label for="const-save"><span data-i18n="con">Constitution</span></label>
+                                <div class="d-flex justify-center align-center">
+                                    <input class="m10" type="checkbox">
+                                    <input id="const-save" class="wid50px" name="const-save" type="number" value="0">
+                                </div>                                
+                                
+                                <label for="wis-save"><span data-i18n="wis">Wisdom</span></label>
+                                <div class="d-flex justify-center align-center">
+                                    <input class="m10" type="checkbox">
+                                    <input id="wis-save" class="wid50px" name="wis-save" type="number" value="0">
+                                </div>                                
+                                
+                                <label for="int-save"><span data-i18n="int">Intelligence</span></label>
+                                <div class="d-flex justify-center align-center">
+                                    <input class="m10" type="checkbox">
+                                    <input id="int-save" class="wid50px" name="int-save" type="number" value="0">
+                                </div>                                
+                                
+                                <label for="cha-save"><span data-i18n="cha">Charisma</span></label>
+                                <div class="d-flex justify-center align-center">
+                                    <input class="m10" type="checkbox">
+                                    <input id="cha-save" class="wid50px" name="cha-save" type="number" value="0">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col d-flex d-flex-column justify-center align-center">
+                            <div class="col flex-1 d-flex d-flex-column container wid100px justify-center align-center">
+                                <label for="strength"><span data-i18n="str">Strength</span></label>
+                                <input id="strength" class="wid50px" name="strength" type="number" value="0">
+                            </div>
+                            <div class="col flex-1 d-flex d-flex-column container wid100px justify-center align-center">
+                                <label for="dexterity"><span data-i18n="dex">Dexterity</span></label>
+                                <input id="dexterity" class="wid50px" name="dexterity" type="number" value="0">
+                            </div>
+                            <div class="col flex-1 d-flex d-flex-column container wid100px justify-center align-center">
+                                <label for="constitution"><span data-i18n="con">Constitution</span>
+                                </label><input id="constitution" class="wid50px" name="constitution" type="number" value="0">
+                            </div>
+                            <div class="col flex-1 d-flex d-flex-column container wid100px justify-center align-center">
+                                <label for="wisdom"><span data-i18n="wis">Wisdom</span></label>
+                                <input id="wisdom" class="wid50px" name="wisdom" type="number" value="0">
+                            </div>
+                            <div class="col flex-1 d-flex d-flex-column container wid100px justify-center align-center">
+                                <label for="inteligence"><span data-i18n="int">Intelligence</span>
+                                </label><input id="inteligence" class="wid50px" name="inteligence" type="number" value="0">
+                            </div>
+                            <div class="col flex-1 d-flex d-flex-column container wid100px justify-center align-center">
+                                <label for="charisma"><span data-i18n="cha">Charisma</span></label>
+                                <input id="charisma" class="wid50px" name="charisma" type="number" value="0">
+                            </div>
+                        </div>
+                        <div class="col d-flex">
+                            <label for="passive"><span data-i18n="passive">Passive Perception</span></label><input id="passive" class="wid50px" type="number" value="0">
+                        </div>
+                        <div class="col">
+                            <label for="other-prof-languages"><span data-i18n="other-prof-languages">Other Proficiencies & Languages</span></label><input id="other-prof-languages" class="wid150px" type="text">
+                        </div>
+                    </div>
+                    <div class="d-flex d-flex-column flex-1">
+                        <div class="col flex-1 d-flex d-flex-column">
+                            <h3 class="col text-center" data-i18n="skills">Skills</h3>
+
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="acrobatics"><span data-i18n="acrobatics">Acrobatics</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="acrobatics" class="wid50px" name="acrobatics" type="number" value="0">
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="animal-handling"><span data-i18n="animal-handling">Animal Handling</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="animal-handling" class="wid50px" name="animal-handling" type="number" value="0">
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-between  align-center">
+                                <label for="arcana"><span data-i18n="arcana">Arcana</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="arcana" class="wid50px" name="arcana" type="number" value="0">                                      
+                                </div>
+                            </div>
+
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="deception"><span data-i18n="deception">Deception</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="deception" class="wid50px" name="deception" type="number" value="0">
+                                </div>                                
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="history"><span data-i18n="history">History</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="history" class="wid50px" name="history" type="number" value="0">
+                                </div>                                
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="insight"><span data-i18n="insight">Insight</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="insight" class="wid50px" name="insight" type="number" value="0">
+                                </div>                    
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="intimidation"><span data-i18n="intimidation">Intimidation</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="intimidation" class="wid50px" name="intimidation" type="number" value="0">
+                                </div>                                
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="investigation"><span data-i18n="investigation">Investigation</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="investigation" class="wid50px" name="investigation" type="number" value="0">
+                                </div>                                
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="medicine"><span data-i18n="medicine">Medicine</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="medicine" class="wid50px" name="medicine" type="number" value="0">
+                                </div>                                
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="nature"><span data-i18n="nature">Nature</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="nature" class="wid50px" name="nature" type="number" value="0">
+                                </div>                                
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="perception"><span data-i18n="perception">Perception</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="perception" class="wid50px" name="perception" type="number" value="0"> 
+                                </div>   
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="performance"><span data-i18n="performance">Performance</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="performance" class="wid50px" name="performance" type="number" value="0">
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="persuasion"><span data-i18n="persuasion">Persuasion</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="persuasion" class="wid50px" name="persuasion" type="number" value="0">
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="religion"><span data-i18n="religion">Religion</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="religion" class="wid50px" name="religion" type="number" value="0">
+                                </div>
+                            </div>
+                                                        
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="sleight-of-hand"><span data-i18n="sleight-of-hand">Sleight of Hand</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="sleight-of-hand" class="wid50px" name="sleight-of-hand" type="number" value="0">
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="sleight-of-hand"><span data-i18n="stealth">Stealth</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="sleight-of-hand" class="wid50px" name="sleight-of-hand" type="number" value="0">
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-between mUD10 align-center">
+                                <label for="survival"><span data-i18n="survival">Survival</span></label>
+                                <div class="d-flex justify-center align center">
+                                    <input class="mUD10" type="checkbox">
+                                    <input id="survival" class="wid50px" name="survival" type="number" value="0">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-2 m10">
+                        <div class="d-grid g-template-50-50 flex-1">
+                            <div class="col d-flex d-flex-column flex-1">
+                                <label class="text-center"><span data-i18n="charInfo">Character Info</span></label>
+                                <div class="d-flex">
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <label for="ArmorClass"><span data-i18n="armorClass">Armor Class</span></label>
+                                        <input class="wid50px" type="number" name="ArmorClass" id="ArmorClass">
+                                    </div>
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <label for="Speed"><span data-i18n="speed">Speed</span></label>
+                                        <input class="wid50px height" type="number" name="Speed" id="Speed">
+                                    </div>
+                                </div>
+                                <div class="d-flex">
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <label for="MaxHp"><span data-i18n="maxHp">Max Hp</span></label>
+                                        <input class="wid50px height" type="number" name="MaxHp" id="MaxHp">
+                                    </div>
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <label for="TempHP"><span data-i18n="tempHp">Temp Hp</span></label>
+                                        <input class="wid50px height" type="number" name="TempHP" id="TempHP">
+                                    </div>
+                                </div>
+                                <div class="d-flex ">
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <label for="CurHp"><span data-i18n="curHp">Current Hp</span></label>
+                                        <input class="wid50perc height" type="number" name="CurHp" id="CurHp">
+                                    </div>
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <label for="CurHp"><span data-i18n="hitDie">Hit Die</span></label>
+                                        <input class="wid50perc height" type="number" name="CurHp" id="CurHp">
+                                    </div>
+                                </div>
+                                <div class="d-flex ">
+                                    <div class="d-flex d-flex-column justify-center align-center col flex-1">
+                                        <h4><span data-i18n="deathSaves">Death Saves</span></h4>
+                                        <div class="d-grid g-template-33-33-33">
+                                            <label class="flex-1 row-start-end" for="Success"><span data-i18n="success">Successes</span></label>
+                                            <input class="m10" type="checkbox" name="Success" id="Success">
+                                            <input class="m10" type="checkbox" name="Success" id="Success">
+                                            <input class="m10" type="checkbox" name="Success" id="Success">
+                                        </div>
+                                        <div class="d-grid g-template-33-33-33">
+                                            <label class="flex-1 row-start-end" for="success"><span data-i18n="failures">Failures</span></label>
+                                            <input class="m10" type="checkbox" name="Failures" id="Failures">
+                                            <input class="m10" type="checkbox" name="Failures" id="Failures">
+                                            <input class="m10" type="checkbox" name="Failures" id="Failures">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col d-flex d-flex-column flex-1">
+                                <label class="text-center" for="inventory"><span data-i18n="inventory">Inventory</span></label>
+                                <textarea class="wid100perc height" name="Inventory" id="inventory"></textarea>
+                            </div>
+                            <div class="col d-flex d-flex-column flex-1">
+                                <label class="text-center" for="spells"><span data-i18n="spellsAttack">Spells/Attacks</span></label>
+                                <textarea class="wid100perc height" name="Spells-Attacks" id="spells"></textarea>
+                            </div>
+                            <div class="col d-flex d-flex-column flex-1">
+                                <label class="text-center" for="features-traits"><span data-i18n="featTrait">Features And Traits</span></label>
+                                <textarea class="wid100perc height" name="Features-Traits" id="features-traits"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex d-flex-column col">
+                    <h3 class="text-center"><span data-i18n="spellSlots">Spell Slots</span></h3>
+                    <div class="flex-1 col d-flex">
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot1"><span data-i18n="lvl1">Level 1</span></label>
+                            <input class="wid20px" type="number" name="spellSlot1" id="spellSlot1">
+                        </div>
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot2"><span data-i18n="lvl2">Level 2 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot2" id="spellSlot2">
+                        </div>
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot3"><span data-i18n="lvl3">Level 3 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot3" id="spellSlot3">
+                        </div>                      
+                    </div>
+                    <div class="flex-1 col d-flex d-flex align-center">
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot4"><span data-i18n="lvl4">Level 4 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot4" id="spellSlot4">
+                            
+                        </div>
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot5"><span data-i18n="lvl5">Level 5 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot5" id="spellSlot5">
+                        </div>
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot6"><span data-i18n="lvl6">Level 6 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot6" id="spellSlot6">
+                        </div>                        
+                    </div>
+                    <div class="flex-1 col d-flex">
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot7"><span data-i18n="lvl7">Level 7 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot7" id="spellSlot7">
+                        </div>
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot8"><span data-i18n="lvl8">Level 8 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot8" id="spellSlot8">
+                        </div>
+                        <div class="flex-1 col d-flex align-center">
+                            <label for="spellSlot9"><span data-i18n="lvl9">Level 9 </span></label>
+                            <input class="wid20px" type="number" name="spellSlot9" id="spellSlot9">
+                        </div>                       
+                    </div>
+                    
+                </div>
+                <div class="d-flex">
+                    <div class="d-flex d-flex-column col flex-1">
+                        <label class="text-center" for="Backstory"><span data-i18n="backstory">Backstory</span></label>
+                        <textarea class="wid100perc height" name="Backstory" id="Backstory"></textarea>
+                    </div>
+                    <div class="d-flex d-flex-column flex-1">
+                        <div class="d-flex d-flex-column col flex-1">
+                            <label class="text-center" for="Backstory"><span data-i18n="charTraits">Character Traits</span></label>
+                            <textarea class="wid100perc height150px" name="Backstory" id="Backstory"></textarea>
+                        </div>
+                        <div class="d-flex d-flex-column col flex-1">
+                            <label class="text-center" for="Backstory"><span data-i18n="ideals">Ideals</span></label>
+                            <textarea class="wid100perc height150px" name="Backstory" id="Backstory"></textarea>
+                        </div>
+                        <div class="d-flex d-flex-column col flex-1">
+                            <label class="text-center" for="Backstory"><span data-i18n="bonds">Bonds</span></label>
+                            <textarea class="wid100perc height150px" name="Backstory" id="Backstory"></textarea>
+                        </div>
+                        <div class="d-flex d-flex-column col flex-1">
+                            <label class="text-center" for="Backstory"><span data-i18n="flaws">Flaws</span></label>
+                            <textarea class="wid100perc height150px" name="Backstory" id="Backstory"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            <div class="dropdown">
+                <button class="cool-btn" id="menuBtn" style="padding: 10px 16px; cursor: pointer;">DICE ROLLER</button>
+                <div id="menuBox" >
+                    <div class="d-flex justify-center align-center">
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d4.png" alt="d4"> <span class="dieCount">0</span></button>                            
+                        </div>
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d6.png" alt="d6"> <span class="dieCount">0</span></button>                             
+                        </div>
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d8.png" alt="d8"> <span class="dieCount">0</span></button>                            
+                        </div>
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d10.png" alt="d10"> <span class="dieCount">0</span></button>                            
+                        </div>                                                                                            
+                    </div>
+                    <div class="d-flex justify-center align-center">
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d12.png" alt="d12">  <span class="dieCount">0</span></button>                           
+                        </div>
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d20.png" alt="d20"> <span class="dieCount">0</span></button>                            
+                        </div>
+                        <div class="dieContainer">
+                            <button class="dieButton m10"><img class="dieImg" src="assets/Images/d100.png" alt="d100"> <span class="dieCount">0</span></button>                                  
+                        </div>                                                
+                    </div>
+                    <div class="d-flex justify-center align-center">
+                        <textarea name="dieResults" id="dieResults" disabled></textarea>
+                        <button class="cool-btn m10" id="dieBtn">Roll</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
