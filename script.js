@@ -61,6 +61,9 @@ const translations = {
     "lvl7": "Level 7",
     "lvl8": "Level 8",
     "lvl9": "Level 9",
+    "disclaimer": "Unofficial fan project, not affiliated with or endorsed by Wizards of the Coast.",
+    "diceRoller": "Dice Roller",
+    "roll": "Roll",
   },
   el: {
     "charName": "Όνομα χαρακτήρα",
@@ -124,6 +127,9 @@ const translations = {
     "lvl7": "Επίπεδο 7",
     "lvl8": "Επίπεδο 8",
     "lvl9": "Επίπεδο 9",
+    "disclaimer": "Ανεπίσημο έργο θαυμαστών, χωρίς σύνδεση με τη Wizards of the Coast ή έγκρισή της.",
+    "diceRoller": "Ρίξε τα ζάρια",
+    "roll": "Ρίξε"
   },
   ru:{
         "charName": "Имя персонажа",
@@ -187,6 +193,10 @@ const translations = {
     "lvl7": "7 уровень",
     "lvl8": "8 уровень",
     "lvl9": "9 уровень",
+    "disclaimer": "Неофициальный фанатский проект, не связанный с Wizards of the Coast и не одобренный ею.",
+    "diceRoller": "Бросить кости",
+    "roll": "Бросить"
+
   }
 };
 
