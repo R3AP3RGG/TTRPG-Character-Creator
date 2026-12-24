@@ -1,6 +1,6 @@
-# DnD Character Creator
+# TTRPG Character Creator
 
-A simple web page for filling in a Dungeons & Dragons character sheet and rolling dice, in English or Greek.
+A simple web page for filling in mainly for a Dungeons & Dragons character sheet and rolling dice, in English, Greek or Russian.
 
 **Live site:** https://r3ap3rgg.github.io/TTRPG-Character-Creator/
 
