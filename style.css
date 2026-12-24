@@ -27,6 +27,14 @@ textarea{
     resize: none;
 }
 
+footer{
+    border: 1px solid #2E2838;
+    background-color: #2E2838;
+}
+
+footer a{
+    color: #D4A24C;
+}
 
 /* CLASSES */
 
@@ -125,6 +133,8 @@ textarea{
     margin: 5px;
     padding: 5px;
 }
+
+
 
 /* DICE ROLLER */
 
