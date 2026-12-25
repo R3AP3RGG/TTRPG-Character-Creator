@@ -342,14 +342,19 @@ input[type="checkbox"]:checked {
 /* RESPONSIVE */
 
 /* tablets and small windows: stack the main columns */
-@media (min-width: 601px) and (max-width: 1300px) {
-    main { margin-inline: 1%; }
+@media (min-width: 601px) and (max-width: 1450px) {
+    main { margin-inline: 12%; }
     .character-creation form { margin: 15px; }
     
     
 }
 
-@media (max-width: 850px) {
+@media (max-width: 1300px) {
+    main { margin-inline: 5%; }
+    .character-creation form { margin: 12px; }
+}
+
+@media (max-width: 1000px) {
     form > .d-flex { flex-direction: column; }
     form > .d-flex > * { flex: none; }
 }

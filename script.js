@@ -173,7 +173,7 @@ const translations = {
     "maxHp": "Макс. хитов",
     "tempHp": "Врем. хиты",
     "curHp": "Текущие хиты",
-    "hitDie": "Кость +здоровье",
+    "hitDie": "Кость +здор.",
     "deathSaves": "Спасброски от смерти",
     "success": "Успехи",
     "failures": "Провалы",
