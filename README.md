@@ -18,6 +18,7 @@ A simple web page for filling in mainly for a Dungeons & Dragons character sheet
 
 ## Planned
 - Hit point counter
+- Add translator in-site
 
 ## Built with
 HTML, CSS and JavaScript
