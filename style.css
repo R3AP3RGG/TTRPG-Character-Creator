@@ -342,9 +342,14 @@ input[type="checkbox"]:checked {
 /* RESPONSIVE */
 
 /* tablets and small windows: stack the main columns */
-@media (max-width: 1100px) {
-    main { margin-inline: 3%; }
+@media (min-width: 601px) and (max-width: 1300px) {
+    main { margin-inline: 1%; }
     .character-creation form { margin: 15px; }
+    
+    
+}
+
+@media (max-width: 850px) {
     form > .d-flex { flex-direction: column; }
     form > .d-flex > * { flex: none; }
 }
@@ -358,6 +363,7 @@ input[type="checkbox"]:checked {
     .character-creation { font-size: 16px; overflow-wrap: anywhere; }
     .character-creation form { margin: 4px; }
     .col { margin: 3px; }
+    
 
     .g-template-50-50 {
         grid-template-columns: minmax(0, 1fr);
